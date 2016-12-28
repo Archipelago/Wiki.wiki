@@ -3,7 +3,7 @@
 
 The API used by other services.
 
-- Developement: **Active**
+- Development: **Active**
 - Priority: **Highest**
 - Current Version: **0.1.0**
 - Github: [Archipelago/API](https://github.com/Archipelago/API)
@@ -13,7 +13,7 @@ The API used by other services.
 
 The website that uses the API.
 
-- Developement: **Active**
+- Development: **Active**
 - Priority: **High**
 - Current Version: **0.0.0**
 - Github: [Archipelago/Website](https://github.com/Archipelago/Website)
